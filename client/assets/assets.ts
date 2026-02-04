@@ -1,4 +1,4 @@
-import user_image from './user-image.png';
+import user_image from './user-image.jpeg';
 import code_icon from './code-icon.png';
 import code_icon_dark from './code-icon-dark.png';
 import edu_icon from './edu-icon.png';
@@ -15,7 +15,7 @@ import logo from './logo.png';
 import logo_dark from './logo_dark.png';
 import mail_icon from './mail_icon.png';
 import mail_icon_dark from './mail_icon_dark.png';
-import profile_img from './profile-img.png';
+import profile_img from './profile-img.jpeg';
 import download_icon from './download-icon.png';
 import hand_icon from './hand-icon.png';
 import header_bg_color from './header-bg-color.png';
@@ -78,37 +78,41 @@ export const assets : any = {
 
 export const workData : any = [
     {
-        title: 'Frontend project',
-        description: 'Web Design',
+        title: 'AI Blogging Platform',
+        description: 'Full Stack Application',
         bgImage: '/work-1.png',
+        link : "https://quickblog-ui.vercel.app/"
     },
     {
-        title: 'Geo based app',
-        description: 'Mobile App',
+        title: 'Multi-HotelOwner Platform',
+        description: 'Full Stack Application',
         bgImage: '/work-2.png',
+        link : "https://quickstay-alpha-one.vercel.app/"
     },
     {
-        title: 'Photography site',
-        description: 'Web Design',
+        title: 'Ecommerce Web Application',
+        description: 'Full Stack Application',
         bgImage: '/work-3.png',
+        link : "https://steveapp-ui.vercel.app/"
     },
     {
-        title: 'UI/UX designing',
-        description: 'UI/UX Design',
+        title: 'LMS Web Application',
+        description: 'Full Stack Application',
         bgImage: '/work-4.png',
+        link : "https://lms-ui-sigma-sable.vercel.app/"
     },
 ]
 
 export const serviceData : any  = [
-    { icon: assets.web_icon, title: 'Web design', description: 'Web development is the process of building, programming...', link: '' },
+    { icon: assets.web_icon, title: 'Frontend development', description: 'Frontend development is the process of building, programming...', link: '' },
     { icon: assets.mobile_icon, title: 'Mobile app', description: 'Mobile app development involves creating software for mobile devices...', link: '' },
-    { icon: assets.ui_icon, title: 'UI/UX design', description: 'UI/UX design focuses on creating a seamless user experience...', link: '' },
-    { icon: assets.graphics_icon, title: 'Graphics design', description: 'Creative design solutions to enhance visual communication...', link: '' },
+    { icon: assets.graphics_icon, title: 'Backend development', description: 'Backend development is the process of building a server...', link: '' },
+    { icon: assets.ui_icon, title: 'UI/UX design', description: 'Creative design solutions to enhance visual communication...', link: '' },
 ]
 
 export const infoList : any = [
-    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Languages', description: 'HTML, CSS, JavaScript React Js, Next Js' },
-    { icon: assets.edu_icon, iconDark: assets.edu_icon_dark, title: 'Education', description: 'B.Tech in Computer Science' },
+    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Languages', description: 'HTML, CSS, JavaScript React Js, Next Js, Node Js, Express Js, Python, FastAPI' },
+    { icon: assets.edu_icon, iconDark: assets.edu_icon_dark, title: 'Education', description: 'B.Sc Computer Science, First Class Honors.' },
     { icon: assets.project_icon, iconDark: assets.project_icon_dark, title: 'Projects', description: 'Built more than 5 projects' }
 ];
 
