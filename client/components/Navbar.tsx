@@ -39,7 +39,7 @@ const Navbar = ({isDarkMode, setIsDarkMode} : {isDarkMode : boolean, setIsDarkMo
 
     <nav className={`fixed transition-all duration-200 ease-in w-full px-5 lg:px-8 xl:px-[8%] py-4 flex justify-between items-center z-50 ${isScroll ? "bg-white bg-opacity-50 backdrop-blur-lg shadow-sm dark:bg-darkTheme dark:shadow-white/20" : ""}`}>
        <a href="">
-        <Image src={isDarkMode ? assets.logo_dark : assets.logo} alt="logo" className="w-28  cursor-pointer mr-14"/>
+        <Image src={isDarkMode ? assets.logo_dark : assets.logo} alt="logo" className="w-28 rounded-full cursor-pointer mr-14"/>
        </a>
 
           <ul className={` hidden md:flex items-center gap-6 lg:gap-8 rounded-full px-12 py-3 ${isScroll ? "" :  "bg-white shadow-sm opacity-50 dark:border dark:border-white/50 dark:bg-transparent"}`}>

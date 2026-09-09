@@ -23,12 +23,12 @@ const Hero = ({isDarkMode} : {isDarkMode : boolean}) => {
       initial={{y:-30, opacity:0}}
       whileInView={{y:0, opacity:1}}
       transition={{duration : 0.8, delay:0.5}}
-      className="text-3xl sm:text-6xl lg:text-[66px] font-ovo">Full stack developer based in Nigeria</motion.h1>
+      className="text-3xl sm:text-5xl lg:text-[55px] font-ovo">Full-Stack & AI/Automation Engineer</motion.h1>
       <motion.p
       initial={{opacity:0}}
       whileInView={{opacity:1}}
       transition={{duration : 0.6, delay:0.7}}
-      >I am a Full-Stack Developer based in Lagos, Nigeria, specializing in building scalable web applications with a year of freelance experience.</motion.p>
+      >I build scalable web and mobile applications using React, Next.js, Node.js and Django — with a growing focus on AI integration and workflow automation.</motion.p>
 
       <div className="flex flex-col sm:flex-row items-center gap-4 mt-4">
         <motion.a href="#contact"
@@ -41,7 +41,7 @@ const Hero = ({isDarkMode} : {isDarkMode : boolean}) => {
         initial={{y:30, opacity:0}}
       whileInView={{y:0, opacity:1}}
       transition={{duration : 0.6, delay:1.2}}
-        href="/sample-resume.pdf" download className="px-10 py-3 rounded-full border-gray-500 border flex items-center gap-2 bg-white dark:text-black">My Resume <Image src={assets.download_icon} alt="" className="w-4"/></motion.a>
+        href="/Stephen_Alu_Resume.docx" download className="px-10 py-3 rounded-full border-gray-500 border flex items-center gap-2 bg-white dark:text-black">My Resume <Image src={assets.download_icon} alt="" className="w-4"/></motion.a>
       </div>
     </div>
   )

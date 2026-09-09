@@ -35,6 +35,9 @@ import right_arrow from './right-arrow.png';
 import send_icon from './send-icon.png';
 import right_arrow_bold from './right-arrow-bold.png';
 import right_arrow_bold_dark from './right-arrow-bold-dark.png';
+import n8n from './n8n-color.png'
+import aws from './aws-color.png'
+import claude from './claudecode-color.png'
 
 export const assets : any = {
     user_image,
@@ -73,7 +76,10 @@ export const assets : any = {
     right_arrow,
     send_icon,
     right_arrow_bold,
-    right_arrow_bold_dark
+    right_arrow_bold_dark,
+    n8n,
+    aws,
+    claude
 };
 
 export const workData : any = [
@@ -81,41 +87,90 @@ export const workData : any = [
         title: 'AI Blogging Platform',
         description: 'Full Stack Application',
         bgImage: '/work-1.png',
-        link : "https://quickblog-ui.vercel.app/"
+        link : "https://quickblog-ui.vercel.app/",
+        fullstack : true
     },
     {
         title: 'Multi-HotelOwner Platform',
         description: 'Full Stack Application',
         bgImage: '/work-2.png',
-        link : "https://quickstay-alpha-one.vercel.app/"
+        link : "https://quickstay-alpha-one.vercel.app/",
+        fullstack : true
+
     },
     {
         title: 'Ecommerce Web Application',
         description: 'Full Stack Application',
         bgImage: '/work-3.png',
-        link : "https://steveapp-ui.vercel.app/"
+        link : "https://steveapp-ui.vercel.app/",
+        fullstack : true
+
     },
     {
         title: 'LMS Web Application',
         description: 'Full Stack Application',
         bgImage: '/work-4.png',
-        link : "https://lms-ui-sigma-sable.vercel.app/"
+        link : "https://lms-ui-sigma-sable.vercel.app/",
+        fullstack : true
+
     },
+
+    {
+        title: 'Next.js Ecommerce Store',
+        description: 'Full Stack Application',
+        bgImage: '/work5.png',
+        link : "https://quick-cart-mu-lake.vercel.app/",
+        fullstack : true
+
+    },
+    {
+        title: 'Chat application',
+        description: 'Full Stack Application',
+        bgImage: '/work6.png',
+        link : "https://chat-with-trent.vercel.app/",
+        fullstack : true
+
+    },
+    {
+        title: 'Zane Systems',
+        description: 'Contact email integration.',        
+        bgImage: '/work7.png',
+        link : "https://zanesystemsgs.com/",
+        fullstack : false
+
+    },
+    {
+        title: 'Neflix clone',
+      description: 'Movie trailers and user auth',
+        bgImage: '/work8.png',
+        link : "https://netflix-kappa-tan.vercel.app/home",
+        fullstack : false
+
+    },
+    {
+        title: 'AI Website Builder',
+        description: 'Workdone. To be deployed soon',
+        bgImage: '/work9.png',
+        link : "",
+        fullstack : true
+
+    },
+    
 ]
 
 export const serviceData : any  = [
     { icon: assets.web_icon, title: 'Frontend development', description: 'Frontend development is the process of building, programming...', link: '' },
     { icon: assets.mobile_icon, title: 'Mobile app', description: 'Mobile app development involves creating software for mobile devices...', link: '' },
     { icon: assets.graphics_icon, title: 'Backend development', description: 'Backend development is the process of building a server...', link: '' },
-    { icon: assets.ui_icon, title: 'UI/UX design', description: 'Creative design solutions to enhance visual communication...', link: '' },
+    { icon: assets.n8n, title: 'AI & Automation', description: 'Building intelligent workflows and integrating AI APIs to automate business processes and eliminate manual bottlenecks.', link: '' },
 ]
 
 export const infoList : any = [
-    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Languages', description: 'HTML, CSS, JavaScript React Js, Next Js, Node Js, Express Js, Python, FastAPI' },
+    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Languages', description: 'HTML, CSS, Tailwind CSS, JavaScript, Typescript, React Js, Next.Js, Node.Js, Express.Js, Python, FastAPI, Django' },
     { icon: assets.edu_icon, iconDark: assets.edu_icon_dark, title: 'Education', description: 'B.Sc Computer Science, First Class Honors.' },
-    { icon: assets.project_icon, iconDark: assets.project_icon_dark, title: 'Projects', description: 'Built more than 5 projects' }
+    { icon: assets.project_icon, iconDark: assets.project_icon_dark, title: 'Projects', description: 'Built 10+ web and mobile applications' }
 ];
 
 export const toolsData : any = [
-    assets.vscode, assets.firebase, assets.mongodb, assets.figma, assets.git
+    assets.vscode, assets.firebase, assets.mongodb, assets.figma, assets.git, assets.n8n, assets.aws, assets.claude
 ];
