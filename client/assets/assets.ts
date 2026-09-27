@@ -149,9 +149,9 @@ export const workData : any = [
     },
     {
         title: 'AI Website Builder',
-        description: 'Workdone. To be deployed soon',
+        description: 'Full-stack app, AI integration',
         bgImage: '/work9.png',
-        link : "",
+        link : "https://site-builder-v.vercel.app/",
         fullstack : true
 
     },
