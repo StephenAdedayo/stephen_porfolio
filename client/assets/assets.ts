@@ -143,7 +143,7 @@ export const workData : any = [
         title: 'Neflix clone',
       description: 'Movie trailers and user auth',
         bgImage: '/work8.png',
-        link : "https://netflix-kappa-tan.vercel.app/home",
+        link : "https://netflix-kappa-tan.vercel.app/",
         fullstack : false
 
     },
